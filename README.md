@@ -1,2 +1,2 @@
-# Wudana
+# Group 2
 GOOD HEALTH AND WELL-BEING 
